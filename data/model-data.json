@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:25:53.154Z",
+  "generatedAt": "2026-12-15T21:40:34.725Z",
   "models": [
     {
       "provider": "anthropic",
@@ -91,7 +91,7 @@
       "provider": "deepseek",
       "model": "deepseek-v4-flash",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z",
+      "retiredAt": "2026-12-15T21:40:34.725Z",
       "pricing": {
         "inputPerM": 0.15,
         "outputPerM": 0.6,
@@ -148,7 +148,7 @@
       "provider": "google-paid",
       "model": "deep-research-pro-preview-12-2025",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google-paid",
@@ -365,6 +365,11 @@
     },
     {
       "provider": "google-paid",
+      "model": "gemini-decision-2",
+      "status": "available"
+    },
+    {
+      "provider": "google-paid",
       "model": "gemini-embedding-001",
       "status": "available"
     },
@@ -470,8 +475,14 @@
     },
     {
       "provider": "google-paid",
-      "model": "lyria-realtime-exp",
+      "model": "lyria-4",
       "status": "available"
+    },
+    {
+      "provider": "google-paid",
+      "model": "lyria-realtime-exp",
+      "status": "retired",
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google-paid",
@@ -482,19 +493,19 @@
       "provider": "google-paid",
       "model": "veo-3.1-fast-generate-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google-paid",
       "model": "veo-3.1-generate-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google-paid",
       "model": "veo-3.1-lite-generate-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google",
@@ -530,7 +541,7 @@
       "provider": "google",
       "model": "deep-research-pro-preview-12-2025",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google",
@@ -747,6 +758,11 @@
     },
     {
       "provider": "google",
+      "model": "gemini-decision-2",
+      "status": "available"
+    },
+    {
+      "provider": "google",
       "model": "gemini-embedding-001",
       "status": "available"
     },
@@ -852,8 +868,14 @@
     },
     {
       "provider": "google",
-      "model": "lyria-realtime-exp",
+      "model": "lyria-4",
       "status": "available"
+    },
+    {
+      "provider": "google",
+      "model": "lyria-realtime-exp",
+      "status": "retired",
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google",
@@ -864,19 +886,19 @@
       "provider": "google",
       "model": "veo-3.1-fast-generate-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google",
       "model": "veo-3.1-generate-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "google",
       "model": "veo-3.1-lite-generate-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "groq",
@@ -897,13 +919,13 @@
       "provider": "groq",
       "model": "groq/compound",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "groq",
       "model": "groq/compound-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "groq",
@@ -934,7 +956,7 @@
       "provider": "groq",
       "model": "qwen/qwen3.6-27b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z",
+      "retiredAt": "2026-12-15T21:40:34.725Z",
       "pricing": {
         "inputPerM": 0,
         "outputPerM": 0
@@ -972,7 +994,7 @@
       "provider": "openai",
       "model": "babbage-002",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -983,73 +1005,73 @@
       "provider": "openai",
       "model": "chatgpt-image-latest",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "davinci-002",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-3.5-turbo",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-3.5-turbo-0125",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-3.5-turbo-1106",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-3.5-turbo-16k",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-3.5-turbo-instruct",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-3.5-turbo-instruct-0914",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-4",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-4-0613",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-4-turbo",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-4-turbo-2024-04-09",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1075,13 +1097,13 @@
       "provider": "openai",
       "model": "gpt-4.1-nano",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-4.1-nano-2025-04-14",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1092,7 +1114,7 @@
       "provider": "openai",
       "model": "gpt-4o-2024-05-13",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1118,13 +1140,13 @@
       "provider": "openai",
       "model": "gpt-4o-mini-search-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-4o-mini-search-preview-2025-03-11",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1160,13 +1182,13 @@
       "provider": "openai",
       "model": "gpt-4o-search-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-4o-search-preview-2025-03-11",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1182,7 +1204,7 @@
       "provider": "openai",
       "model": "gpt-5",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z",
+      "retiredAt": "2026-12-15T21:40:34.725Z",
       "pricing": {
         "inputPerM": 3,
         "outputPerM": 15
@@ -1192,25 +1214,25 @@
       "provider": "openai",
       "model": "gpt-5-2025-08-07",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5-chat-latest",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5-codex",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z",
+      "retiredAt": "2026-12-15T21:40:34.725Z",
       "pricing": {
         "inputPerM": 0.25,
         "outputPerM": 2
@@ -1220,13 +1242,13 @@
       "provider": "openai",
       "model": "gpt-5-mini-2025-08-07",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5-nano",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z",
+      "retiredAt": "2026-12-15T21:40:34.725Z",
       "pricing": {
         "inputPerM": 0.05,
         "outputPerM": 0.4
@@ -1236,19 +1258,19 @@
       "provider": "openai",
       "model": "gpt-5-nano-2025-08-07",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5-pro-2025-10-06",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1274,25 +1296,25 @@
       "provider": "openai",
       "model": "gpt-5.1-chat-latest",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5.1-codex",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5.1-codex-max",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5.1-codex-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1308,13 +1330,13 @@
       "provider": "openai",
       "model": "gpt-5.2-chat-latest",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-5.2-codex",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1330,7 +1352,7 @@
       "provider": "openai",
       "model": "gpt-5.3-chat-latest",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1511,7 +1533,7 @@
       "provider": "openai",
       "model": "gpt-audio-mini-2025-10-06",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1522,19 +1544,19 @@
       "provider": "openai",
       "model": "gpt-image-1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-image-1-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "gpt-image-1.5",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1650,61 +1672,61 @@
       "provider": "openai",
       "model": "o1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o1-2024-12-17",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o1-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o1-pro-2025-03-19",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o3",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o3-2025-04-16",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o3-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o3-mini-2025-01-31",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o4-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "o4-mini-2025-04-16",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1720,13 +1742,13 @@
       "provider": "openai",
       "model": "sora-2",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
       "model": "sora-2-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openai",
@@ -1852,7 +1874,7 @@
       "provider": "openrouter",
       "model": "~openai/gpt-latest",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -1883,7 +1905,7 @@
       "provider": "openrouter",
       "model": "~unbiased/pareto-latest",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -1969,7 +1991,7 @@
       "provider": "openrouter",
       "model": "amazon/nova-premier-v1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -1980,13 +2002,13 @@
       "provider": "openrouter",
       "model": "anthracite-org/magnum-v4-72b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "anthropic/claude-3-haiku",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -1997,7 +2019,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-fable-5:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2028,7 +2050,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-haiku-4.5:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2044,7 +2066,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-opus-4",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2055,7 +2077,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-opus-4.1:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2066,7 +2088,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-opus-4.5:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2077,7 +2099,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-opus-4.6:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2088,7 +2110,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-opus-4.7:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2099,7 +2121,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-opus-4.8:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2125,7 +2147,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-4",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2136,7 +2158,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-4.5:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2147,7 +2169,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-4.6:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2158,7 +2180,7 @@
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2174,19 +2196,19 @@
       "provider": "openrouter",
       "model": "apodex/apodex-1.1-mini:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "arcee-ai/trinity-large-thinking",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "baidu/ernie-4.5-vl-424b-a47b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2197,7 +2219,7 @@
       "provider": "openrouter",
       "model": "baidu/ernie-5.5-flash-preview:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2208,13 +2230,13 @@
       "provider": "openrouter",
       "model": "bytedance-seed/seed-1.6",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "bytedance-seed/seed-1.6-flash",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2225,7 +2247,7 @@
       "provider": "openrouter",
       "model": "bytedance-seed/seed-2.0-code",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2276,7 +2298,7 @@
       "provider": "openrouter",
       "model": "cohere/north-mini-code:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2297,7 +2319,7 @@
       "provider": "openrouter",
       "model": "deepseek/deepseek-r1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2308,7 +2330,7 @@
       "provider": "openrouter",
       "model": "deepseek/deepseek-r1-distill-llama-70b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2345,7 +2367,7 @@
       "provider": "openrouter",
       "model": "deepseek/deepseek-v4-flash-0731:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2356,7 +2378,7 @@
       "provider": "openrouter",
       "model": "deepseek/deepseek-v4-flash-vision-exp:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2372,7 +2394,7 @@
       "provider": "openrouter",
       "model": "deepseek/deepseek-v4-pro-0813:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2401,6 +2423,11 @@
     },
     {
       "provider": "openrouter",
+      "model": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "status": "available"
+    },
+    {
+      "provider": "openrouter",
       "model": "deepseek/deepseek-v4.1-flash:batch",
       "status": "available"
     },
@@ -2408,7 +2435,7 @@
       "provider": "openrouter",
       "model": "dots-studio/dots-3-note-preview:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2424,7 +2451,7 @@
       "provider": "openrouter",
       "model": "google/gemini-2.5-flash",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2440,19 +2467,19 @@
       "provider": "openrouter",
       "model": "google/gemini-2.5-flash-lite:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "google/gemini-2.5-flash:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "google/gemini-2.5-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2463,13 +2490,13 @@
       "provider": "openrouter",
       "model": "google/gemini-2.5-pro-preview-05-06",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "google/gemini-2.5-pro:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2700,7 +2727,7 @@
       "provider": "openrouter",
       "model": "google/gemma-4-31b-it:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2731,7 +2758,7 @@
       "provider": "openrouter",
       "model": "ibm-granite/granite-4.0-h-micro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2742,19 +2769,19 @@
       "provider": "openrouter",
       "model": "inception/mercury-2",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inception/mercury-2.5",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inception/mercury-3",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2765,42 +2792,43 @@
       "provider": "openrouter",
       "model": "inclusionai/ling-3.0-flash-fin",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inclusionai/ling-3.0-flash-sante",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inclusionai/ling-3.0-flash-sante:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inclusionai/ling-3.0-flash-vl",
-      "status": "available"
+      "status": "retired",
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inclusionai/ling-3.0-flash-vl:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "inclusionai/ling-3.0-tiny",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2822,7 +2850,7 @@
       "provider": "openrouter",
       "model": "inclusionai/ling-3.2-flash:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2841,6 +2869,11 @@
     },
     {
       "provider": "openrouter",
+      "model": "juice/juice-1",
+      "status": "available"
+    },
+    {
+      "provider": "openrouter",
       "model": "kt/midm-k-3.0-pro",
       "status": "available"
     },
@@ -2848,25 +2881,25 @@
       "provider": "openrouter",
       "model": "kwaipilot/kat-coder-pro-v2",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "kwaipilot/kat-coder-pro-v2.5",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "liquid/lfm-2.5-2.6b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "liquid/lfm-2.5-2.6b:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2887,13 +2920,13 @@
       "provider": "openrouter",
       "model": "mancer/weaver",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "meituan/longcat-2.0",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2909,7 +2942,7 @@
       "provider": "openrouter",
       "model": "meta-llama/llama-3.2-1b-instruct",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2971,7 +3004,7 @@
       "provider": "openrouter",
       "model": "meta/muse-spark-1.2-contributor",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -2982,7 +3015,7 @@
       "provider": "openrouter",
       "model": "meta/muse-spark-1.3-contributor",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3003,37 +3036,37 @@
       "provider": "openrouter",
       "model": "microsoft/wizardlm-2-8x22b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "minimax/minimax-01",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "minimax/minimax-m1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "minimax/minimax-m2",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "minimax/minimax-m2-her",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "minimax/minimax-m2.1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3065,7 +3098,7 @@
       "provider": "openrouter",
       "model": "minimax/minimax-m3.1-flash:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3087,7 +3120,7 @@
       "provider": "openrouter",
       "model": "mistralai/devstral-2512",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3114,13 +3147,13 @@
       "provider": "openrouter",
       "model": "mistralai/mistral-large",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "mistralai/mistral-large-2407",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3142,7 +3175,7 @@
       "provider": "openrouter",
       "model": "mistralai/mistral-medium-3",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3158,13 +3191,13 @@
       "provider": "openrouter",
       "model": "mistralai/mistral-medium-3.1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "mistralai/mistral-medium-3.1:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3175,7 +3208,7 @@
       "provider": "openrouter",
       "model": "mistralai/mistral-saba",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3207,7 +3240,7 @@
       "provider": "openrouter",
       "model": "mistralai/mixtral-8x22b-instruct",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3223,31 +3256,31 @@
       "provider": "openrouter",
       "model": "moondream/moondream3-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "moondream/moondream3.1-9b-a2b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "moonshotai/kimi-k2",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "moonshotai/kimi-k2-0905",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "moonshotai/kimi-k2-thinking",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3313,43 +3346,43 @@
       "provider": "openrouter",
       "model": "nex-agi/nex-n2.5-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "nex-agi/nex-n2.5-mini:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "nex-agi/nex-n2.5-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "nex-agi/nex-n2.5-pro:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "nex-agi/nex-n2.6",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "nousresearch/hermes-3-llama-3.1-405b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "nousresearch/hermes-3-llama-3.1-70b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3375,7 +3408,7 @@
       "provider": "openrouter",
       "model": "nvidia/nemotron-3-super-120b-a12b:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3391,13 +3424,13 @@
       "provider": "openrouter",
       "model": "nvidia/nemotron-3.5-content-safety",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "nvidia/nemotron-3.5-content-safety:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3428,55 +3461,55 @@
       "provider": "openrouter",
       "model": "openai/gpt-3.5-turbo",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-3.5-turbo-0613",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-3.5-turbo-16k",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-3.5-turbo-instruct",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-3.5-turbo:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-4",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-4-turbo",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-4-turbo-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-4-turbo:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3492,7 +3525,7 @@
       "provider": "openrouter",
       "model": "openai/gpt-4.1-mini:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3503,13 +3536,13 @@
       "provider": "openrouter",
       "model": "openai/gpt-4.1-nano:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-4.1:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3545,13 +3578,13 @@
       "provider": "openrouter",
       "model": "openai/gpt-4o-mini:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-4o:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3562,13 +3595,13 @@
       "provider": "openrouter",
       "model": "openai/gpt-5-image",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-5-image-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3579,7 +3612,7 @@
       "provider": "openrouter",
       "model": "openai/gpt-5-mini:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3590,25 +3623,25 @@
       "provider": "openrouter",
       "model": "openai/gpt-5-nano:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-5-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-5-pro:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-5:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3634,7 +3667,7 @@
       "provider": "openrouter",
       "model": "openai/gpt-5.1:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3645,7 +3678,7 @@
       "provider": "openrouter",
       "model": "openai/gpt-5.2-chat",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3661,13 +3694,13 @@
       "provider": "openrouter",
       "model": "openai/gpt-5.2-pro:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-5.2:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3693,7 +3726,7 @@
       "provider": "openrouter",
       "model": "openai/gpt-5.4-mini:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3704,7 +3737,7 @@
       "provider": "openrouter",
       "model": "openai/gpt-5.4-nano:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3715,13 +3748,13 @@
       "provider": "openrouter",
       "model": "openai/gpt-5.4-pro:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-5.4:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -3737,13 +3770,13 @@
       "provider": "openrouter",
       "model": "openai/gpt-5.5-pro:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/gpt-5.5:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4001,67 +4034,67 @@
       "provider": "openrouter",
       "model": "openai/o1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o1-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o3",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o3-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o3-mini-high",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o3-mini:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o3-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o3:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o4-mini",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o4-mini-high",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "openai/o4-mini:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4082,7 +4115,7 @@
       "provider": "openrouter",
       "model": "openrouter/bodybuilder",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4108,7 +4141,7 @@
       "provider": "openrouter",
       "model": "particle-ai/particle-1:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4149,25 +4182,25 @@
       "provider": "openrouter",
       "model": "poolside/laguna-s-2.1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "poolside/laguna-s-2.1:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "poolside/laguna-xs-2.1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "poolside/laguna-xs-2.1:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4188,7 +4221,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen-2.5-7b-instruct",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4204,7 +4237,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen-plus-2025-07-28",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4220,7 +4253,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-235b-a22b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4231,7 +4264,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-235b-a22b-thinking-2507",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4247,7 +4280,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-30b-a3b-thinking-2507",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4258,7 +4291,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-8b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4284,19 +4317,19 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-coder-plus",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "qwen/qwen3-max",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "qwen/qwen3-max-thinking",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4307,7 +4340,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-next-80b-a3b-thinking",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4318,7 +4351,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-vl-235b-a22b-thinking",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4329,13 +4362,13 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-vl-30b-a3b-thinking",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "qwen/qwen3-vl-32b-instruct",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4346,7 +4379,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3-vl-8b-thinking",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4382,7 +4415,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3.5-9b:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4423,7 +4456,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3.6-max-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4459,7 +4492,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3.8-2.4t-a95b:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4475,7 +4508,7 @@
       "provider": "openrouter",
       "model": "qwen/qwen3.8-27b:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4485,6 +4518,11 @@
     {
       "provider": "openrouter",
       "model": "qwen/qwen3.8-flash",
+      "status": "available"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3.8-flash-next",
       "status": "available"
     },
     {
@@ -4531,7 +4569,7 @@
       "provider": "openrouter",
       "model": "recursive/flint-v1.0:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4587,7 +4625,7 @@
       "provider": "openrouter",
       "model": "sakana/sakana-namazu",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4598,13 +4636,13 @@
       "provider": "openrouter",
       "model": "sao10k/l3.1-euryale-70b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "sao10k/l3.3-euryale-70b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4618,6 +4656,11 @@
     },
     {
       "provider": "openrouter",
+      "model": "scaledown/toolcall-fast:free",
+      "status": "available"
+    },
+    {
+      "provider": "openrouter",
       "model": "scaledown/toolcall:free",
       "status": "available"
     },
@@ -4625,31 +4668,31 @@
       "provider": "openrouter",
       "model": "stealth/crouton-alpha",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "stealth/space-bunny-alpha",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "stealth/tinsel-alpha",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "stealth/union-alpha",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "stepfun/step-3.5-flash",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4665,13 +4708,13 @@
       "provider": "openrouter",
       "model": "stepfun/step-5-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "tencent/hunyuan-a13b-instruct",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4692,13 +4735,13 @@
       "provider": "openrouter",
       "model": "tencent/hy3",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "tencent/hy3-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4714,7 +4757,7 @@
       "provider": "openrouter",
       "model": "tencent/hy4-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4755,7 +4798,7 @@
       "provider": "openrouter",
       "model": "thinkingmachines/inkling-2-small:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4772,19 +4815,19 @@
       "provider": "openrouter",
       "model": "thinkingmachines/inkling-small:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "thinkingmachines/inkling:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "thinkingmachines/inkling:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4801,31 +4844,31 @@
       "provider": "openrouter",
       "model": "unbiased/pareto",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "unbiased/pareto-26.10",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "unbiased/pareto-26.10-preview",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "unbiased/pareto-26.9",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "undi95/remm-slerp-l2-13b",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4836,13 +4879,13 @@
       "provider": "openrouter",
       "model": "upstage/solar-mini4",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "upstage/solar-pro-3",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4908,19 +4951,19 @@
       "provider": "openrouter",
       "model": "x-ai/grok-build-0.1",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "xiaomi/mimo-v2.5",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "xiaomi/mimo-v2.5-pro",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -4946,7 +4989,7 @@
       "provider": "openrouter",
       "model": "xingchen-agi/xing4.0-29b-a4b:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
@@ -5012,13 +5055,13 @@
       "provider": "openrouter",
       "model": "z-ai/glm-5.2:batch",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
       "model": "z-ai/glm-5.2:free",
       "status": "retired",
-      "retiredAt": "2026-12-14T17:25:53.154Z"
+      "retiredAt": "2026-12-15T21:40:34.725Z"
     },
     {
       "provider": "openrouter",
